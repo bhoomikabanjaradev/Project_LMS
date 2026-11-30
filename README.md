@@ -1,6 +1,14 @@
-# Libra — Library Management System
+<div align="center">
 
-A Java 21 Library Management System with a **JavaFX desktop frontend**, **Spring Boot REST backend**, and **MySQL database**.
+# 📚 Library Management System
+
+**A Java 21 Library Management System with a **JavaFX desktop frontend**, **Spring Boot REST backend**, and **MySQL database**.**
+
+*<i> Project PPT :  [PPT](https://docs.google.com/presentation/d/1tFu5Z0mA4Njdp16v15W0KSeNod2ctn5K/edit?usp=sharing&ouid=110601545158287499720&rtpof=true&sd=true) <i>*
+</div>
+
+
+
 
 ## Project structure
 
@@ -46,6 +54,7 @@ cd frontend
 .\mvnw.cmd clean javafx:run
 
 or
+
 cd frontend            
 ..\mvnw.cmd -DskipTests compile
 ..\mvnw.cmd javafx:run             
@@ -64,9 +73,3 @@ The desktop application connects to the backend at `http://localhost:8080/api`.
 ## Database
 
 The existing MySQL configuration is retained in `src/main/resources/application.properties`. Make sure MySQL is running and the local credentials and `library_management` database are correct.
-
-
-
-
-### Database and frontend notes
-Hibernate's existing `ddl-auto=update` setting is retained; after backup, restarting the backend should create the new `students`, `teachers` and `borrowing_records` tables without dropping the books table. The current JavaFX Students and Teachers pages are still placeholders, and the current book issue/return buttons still call the old stock-only endpoints. The REST endpoints added above must be connected to JavaFX screens before the complete Phase 5 workflow is available from the desktop UI.
