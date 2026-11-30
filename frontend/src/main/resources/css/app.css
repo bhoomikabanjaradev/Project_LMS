@@ -1,0 +1,291 @@
+/* JavaFX desktop theme for the Libra Smart Library application. */
+.root {
+    -fx-font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    -fx-background-color: #f4f6fc;
+}
+.app-root {
+    -fx-background-color: #f4f6fc;
+}
+.sidebar {
+    -fx-background-color: #0b1615;
+}
+.brand-logo {
+    -fx-background-color: #0d9488;
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-min-width: 42px;
+    -fx-min-height: 42px;
+    -fx-alignment: center;
+    -fx-background-radius: 13px;
+}
+.brand-name {
+    -fx-text-fill: white;
+    -fx-font-size: 25px;
+    -fx-font-weight: 800;
+}
+.brand-subtitle {
+    -fx-text-fill: #9ca3af;
+    -fx-font-size: 9px;
+    -fx-letter-spacing: 2px;
+}
+.section-label {
+    -fx-text-fill: #64748b;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-padding: 12px 10px 5px 10px;
+}
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #cbd5e1;
+    -fx-font-size: 13px;
+    -fx-font-weight: 500;
+    -fx-alignment: center-left;
+    -fx-padding: 13px 14px;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+}
+.nav-button:hover {
+    -fx-background-color: #1f3430;
+    -fx-text-fill: white;
+}
+.nav-button:focused {
+    -fx-background-color: linear-gradient(to right, #047857, #0d9488, #14b8a6);
+    -fx-text-fill: white;
+}
+.help-card {
+    -fx-background-color: #1f2937;
+    -fx-background-radius: 15px;
+    -fx-padding: 17px;
+}
+.help-icon {
+    -fx-text-fill: #5eead4;
+    -fx-font-size: 22px;
+}
+.help-title {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+.help-text {
+    -fx-text-fill: #9ca3af;
+    -fx-font-size: 11px;
+}
+.page-content {
+    -fx-padding: 26px 34px 30px 34px;
+    -fx-spacing: 16px;
+    -fx-background-color: #f4f6fc;
+}
+.topbar-title {
+    -fx-text-fill: #0b1615;
+    -fx-font-size: 21px;
+    -fx-font-weight: bold;
+}
+.muted-text {
+    -fx-text-fill: #64748b;
+    -fx-font-size: 12px;
+}
+.connection-label {
+    -fx-font-size: 11px;
+    -fx-padding: 7px 10px;
+    -fx-background-radius: 15px;
+}
+.connection-online {
+    -fx-text-fill: #047857;
+    -fx-background-color: #d1fae5;
+}
+.connection-offline {
+    -fx-text-fill: #b91c1c;
+    -fx-background-color: #fee2e2;
+}
+.avatar {
+    -fx-background-color: #0d9488;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-padding: 10px 13px;
+    -fx-background-radius: 30px;
+}
+.profile-text {
+    -fx-text-fill: #0b1615;
+    -fx-font-size: 11px;
+}
+.page-heading {
+    -fx-text-fill: #0b1615;
+    -fx-font-size: 26px;
+    -fx-font-weight: 800;
+}
+.welcome-banner {
+    -fx-background-color: linear-gradient(to right, #047857, #0d9488, #14b8a6);
+    -fx-background-radius: 18px;
+    -fx-padding: 25px 29px;
+}
+.banner-title {
+    -fx-text-fill: white;
+    -fx-font-size: 23px;
+    -fx-font-weight: bold;
+}
+.banner-text {
+    -fx-text-fill: #e0f2f1;
+    -fx-font-size: 13px;
+}
+.stats-row {
+    -fx-spacing: 14px;
+}
+.stat-card {
+    -fx-background-color: white;
+    -fx-background-radius: 16px;
+    -fx-border-color: #e9edf5;
+    -fx-border-radius: 16px;
+    -fx-padding: 18px;
+    -fx-effect: dropshadow(gaussian, rgba(15,23,42,0.04), 12, 0, 0, 3);
+}
+.stat-icon {
+    -fx-min-width: 42px;
+    -fx-min-height: 42px;
+    -fx-alignment: center;
+    -fx-background-radius: 12px;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+.stat-blue { -fx-background-color: #e0e7ff; -fx-text-fill: #4338ca; }
+.stat-purple { -fx-background-color: #f3e8ff; -fx-text-fill: #9333ea; }
+.stat-green { -fx-background-color: #dcfce7; -fx-text-fill: #16a34a; }
+.stat-orange { -fx-background-color: #ffedd5; -fx-text-fill: #ea580c; }
+.stat-name {
+    -fx-text-fill: #64748b;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-letter-spacing: 1px;
+}
+.stat-number {
+    -fx-text-fill: #0b1615;
+    -fx-font-size: 28px;
+    -fx-font-weight: 800;
+}
+.section-title {
+    -fx-text-fill: #0b1615;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+.count-pill {
+    -fx-background-color: #ccfbf1;
+    -fx-text-fill: #047857;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 7px 13px;
+    -fx-background-radius: 20px;
+}
+.book-table {
+    -fx-background-color: white;
+    -fx-background-radius: 14px;
+    -fx-border-color: #e9edf5;
+    -fx-border-radius: 14px;
+    -fx-padding: 8px;
+    -fx-font-size: 12px;
+}
+.book-table .column-header-background {
+    -fx-background-color: #f8fafc;
+    -fx-background-radius: 9px 9px 0 0;
+}
+.book-table .column-header {
+    -fx-background-color: transparent;
+    -fx-size: 38px;
+}
+.book-table .column-header .label {
+    -fx-text-fill: #64748b;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+.book-table .table-row-cell {
+    -fx-cell-size: 42px;
+    -fx-border-color: transparent transparent #f1f5f9 transparent;
+}
+.book-table .table-row-cell:selected {
+    -fx-background-color: #ccfbf1;
+}
+.info-card, .placeholder-card {
+    -fx-background-radius: 15px;
+    -fx-padding: 18px;
+}
+.info-blue { -fx-background-color: #eef2ff; }
+.info-green { -fx-background-color: #ecfdf5; }
+.info-title {
+    -fx-text-fill: #0b1615;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+.info-body {
+    -fx-text-fill: #64748b;
+    -fx-font-size: 11px;
+}
+.placeholder-card {
+    -fx-background-color: white;
+    -fx-border-color: #e9edf5;
+    -fx-border-radius: 15px;
+}
+.search-field {
+    -fx-background-color: white;
+    -fx-border-color: #dbe3ed;
+    -fx-border-radius: 9px;
+    -fx-background-radius: 9px;
+    -fx-padding: 11px 13px;
+}
+.primary-button {
+    -fx-background-color: linear-gradient(to right, #047857, #0d9488, #14b8a6);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 9px;
+    -fx-padding: 11px 16px;
+    -fx-cursor: hand;
+}
+.primary-button:hover { -fx-opacity: 0.9; }
+.secondary-button {
+    -fx-background-color: white;
+    -fx-text-fill: #334155;
+    -fx-border-color: #dbe3ed;
+    -fx-border-radius: 9px;
+    -fx-background-radius: 9px;
+    -fx-padding: 10px 14px;
+    -fx-cursor: hand;
+}
+.danger-button {
+    -fx-background-color: #fff1f2;
+    -fx-text-fill: #be123c;
+    -fx-background-radius: 9px;
+    -fx-padding: 10px 14px;
+    -fx-cursor: hand;
+}
+
+/* Premium navy + teal login experience */
+.login-page { -fx-background-color: #071a31; }
+.login-brand-panel {
+    -fx-background-color: linear-gradient(to bottom right, #06213f, #0b3555, #075b68);
+    -fx-pref-width: 43%; -fx-min-width: 350px;
+    -fx-border-color: transparent #0d9488 transparent transparent;
+    -fx-border-width: 0 5px 0 0;
+}
+.login-emblem { -fx-text-fill: #f5c451; -fx-font-size: 52px; -fx-font-weight: bold; }
+.login-brand-title { -fx-text-fill: #ffffff; -fx-font-size: 35px; -fx-font-weight: 800; -fx-text-alignment: center; }
+.login-tagline { -fx-text-fill: #5eead4; -fx-font-size: 13px; -fx-font-weight: bold; -fx-letter-spacing: 2px; }
+.login-quote { -fx-text-fill: #dbeafe; -fx-font-size: 17px; -fx-font-style: italic; -fx-line-spacing: 6px; }
+.login-brand-foot { -fx-text-fill: #93c5d8; -fx-font-size: 10px; -fx-letter-spacing: 2px; }
+.login-form-panel { -fx-background-color: linear-gradient(to bottom right, #102943, #0a1c31); }
+.login-heading { -fx-text-fill: white; -fx-font-size: 32px; -fx-font-weight: 800; }
+.login-subheading { -fx-text-fill: #a9bfd1; -fx-font-size: 14px; }
+.login-field-label { -fx-text-fill: #b8d3e5; -fx-font-size: 10px; -fx-font-weight: bold; -fx-letter-spacing: 1.5px; }
+.login-input { -fx-background-color: #172f49; -fx-text-fill: white; -fx-prompt-text-fill: #91a8bd; -fx-border-color: #3b5875; -fx-border-radius: 10px; -fx-background-radius: 10px; -fx-padding: 13px 15px; -fx-font-size: 14px; }
+.login-input:focused { -fx-border-color: #14b8a6; -fx-border-width: 1.5px; }
+.login-input .list-cell { -fx-text-fill: #ffffff; -fx-background-color: #172f49; }
+.login-check { -fx-text-fill: #c7d8e7; -fx-font-size: 12px; }
+.login-check .box { -fx-background-color: #172f49; -fx-border-color: #4c6c89; -fx-border-radius: 4px; -fx-background-radius: 4px; }
+.login-check:selected .mark { -fx-background-color: #ffffff; }
+.login-link { -fx-text-fill: #2dd4bf; -fx-border-color: transparent; -fx-font-size: 12px; }
+.login-error { -fx-text-fill: #fca5a5; -fx-font-size: 12px; -fx-min-height: 18px; }
+.login-sign-in { -fx-background-color: linear-gradient(to right, #0d9488, #14b8a6); -fx-text-fill: white; -fx-font-size: 15px; -fx-font-weight: 800; -fx-padding: 15px; -fx-background-radius: 10px; -fx-cursor: hand; }
+.login-sign-in:hover { -fx-background-color: linear-gradient(to right, #0f766e, #0d9488); }
+.login-sign-in:disabled { -fx-opacity: 0.65; }
+.login-account-help { -fx-text-fill: #a9bfd1; -fx-font-size: 12px; -fx-padding: 8px 0 0 0; }
+.login-contact { -fx-background-color: transparent; -fx-text-fill: #67e8f9; -fx-border-color: #0ea5b7; -fx-border-radius: 9px; -fx-background-radius: 9px; -fx-padding: 12px; -fx-font-size: 11px; -fx-font-weight: bold; -fx-cursor: hand; }
+.login-contact:hover { -fx-background-color: rgba(14,165,183,0.12); }
+.login-footer { -fx-text-fill: #66849e; -fx-font-size: 9px; -fx-letter-spacing: 1.5px; -fx-padding: 10px 0 0 0; }

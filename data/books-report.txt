@@ -1,0 +1,17 @@
+LIBRARY BOOK REPORT
+===================
+
+Book ID: BK201
+Title: Java Programming
+Author: James Gosling
+Category: Programming
+Total Copies: 5
+Available Copies: 5
+-----------------------------
+Book ID: BK202
+Title: Clean Code
+Author: Robert Martin
+Category: Software Engineering
+Total Copies: 3
+Available Copies: 3
+-----------------------------
