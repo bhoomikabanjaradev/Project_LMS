@@ -43,6 +43,11 @@ Keep the backend running. Open a second terminal:
 ```powershell
 cd frontend
 .\mvnw.cmd clean javafx:run
+
+or
+cd frontend            
+..\mvnw.cmd -DskipTests compile
+..\mvnw.cmd javafx:run             
 ```
 
 The desktop application connects to the backend at `http://localhost:8080/api`.
