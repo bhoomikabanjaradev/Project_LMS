@@ -31,6 +31,7 @@ library-management-system/
 Open a terminal in the project root:
 
 ```powershell
+.\mvnw.cmd clean           
 .\mvnw.cmd spring-boot:run
 ```
 
